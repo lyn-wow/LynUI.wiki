@@ -1,6 +1,7 @@
 ### Lyn
 
 - Aurora plugin for ls: Toasts
+- LiteBag/Aurora: Fix bug (Open Inventory, go to Merchant, Open Merchant window. Bag lose borders)
 
 ### LynExperience
 
