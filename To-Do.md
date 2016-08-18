@@ -1,7 +1,8 @@
 ### Lyn
 
-- Aurora plugin for ls: Toasts
+- Aurora: plugin for ls: Toasts
 - LiteBag/Aurora: Fix bug (Open Inventory, go to Merchant, Open Merchant window. Bag lose borders)
+- ~~Aurora: Adding "Invite" Button back to FriendsFrame~~
 
 ### LynExperience
 
@@ -9,11 +10,11 @@
 
 ### LynInfoBar
 
-- Remove debug prints
+- ~~Remove debug prints~~
 
 ### LynQuest
 
-- Rework
+- ~~Rework~~
 
 ### oUF_Lyn
 
