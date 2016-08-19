@@ -35,7 +35,7 @@ No, not really. But you can use one of the Lyn statusbar textures which are avai
 
 ### How can I use your button skin on my WeakAura icons?
 
-Not possible.
+Not possible. Best you could do is when you use [CleanIcons](http://www.wowinterface.com/downloads/info19844-CleanIcons-Thin.html)
 
 ### How can I add more action bars?
 
