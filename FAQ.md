@@ -76,6 +76,12 @@ Type in `/rbf reset` into the chat.
 
 No, I removed that. I am planning on adding that as an external bar, so you can show it even if you are not at maximum level. This is, however, at low priority for me.
 
+### How can I move a specific unit frame?
+
+1. Open `oUF_Lyn/lyn.lua`
+2. Search for `oUF:Factory(function(self)`, after that
+3. Change the `SetPoint()` values of the specific frame
+
 ### How can I change <insert anything here> on the unit frames?
 
 As I always stated, this is my personal UI, I have no time and, especially, desire to give support for modifying my UI. Because when I do, you also want help if something does not work while doing so.
