@@ -80,7 +80,7 @@ No, I removed that. I am planning on adding that as an external bar, so you can 
 
 1. Open `oUF_Lyn/lyn.lua`
 2. Search for `oUF:Factory(function(self)`, after that
-3. Change the `SetPoint()` values of the specific frame
+3. Change the `SetPoint()` values of the specific frame you want to move
 
 ### How can I change <insert anything here> on the unit frames?
 
