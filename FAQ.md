@@ -18,6 +18,11 @@ Right click on the clock. The Blizzard options work on my clock, too.
 
 Yes. That is because the one I use is not free. So I can't include it to my UI.
 
+### Which font are you using?
+
+- The big font is modified [Gotham Narrow Ultra](http://www.typography.com/fonts/gotham/styles/)
+- The small one is [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed)
+
 ### How can I change the damage font?
 
 1. Open `Lyn/modules/tweaks.lua`
