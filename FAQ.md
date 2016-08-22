@@ -87,6 +87,12 @@ No, I removed that. I am planning on adding that as an external bar, so you can 
 2. Search for `oUF:Factory(function(self)`, after that
 3. Change the `SetPoint()` values of the specific frame you want to move
 
+### How can I disable raid or party frames?
+
+1. Open `oUF_Lyn/lyn.lua`
+2. Search for `self:SetActiveStyle'Lyn - Party'` or `self:SetActiveStyle'Lyn - Raid'`
+3. Delete or comment out everything from this party till the `party:SetPoint` or `raid:SetPoint` part. Including that line.
+
 ### How can I change <insert anything here> on the unit frames?
 
 As I always stated, this is my personal UI, I have no time and, especially, desire to give support for modifying my UI. Because when I do, you also want help if something does not work while doing so.
