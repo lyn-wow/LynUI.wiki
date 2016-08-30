@@ -8,7 +8,7 @@ Post it under the [Issues](https://github.com/mtthsw/LynUI/issues) section. Also
 
 ### Do you have or planning a healing layout?
 
-I did, yes. But I have thrown away the idea. Use Grid or VuhDo for that. It's quite easy to get a fitting look with these addons.
+I did, yes. But if you want a serious healing layout use [Grid2](https://mods.curse.com/addons/wow/grid2) or [Vuhdo](https://mods.curse.com/addons/wow/vuhdo). I only impelement a basic Grid-style layout.
 
 ### How can I change the clock format?
 
@@ -28,15 +28,11 @@ Yes. That is because the one I use is not free. So I can't include it to my UI.
 1. Open `Lyn/modules/tweaks.lua`
 2. Change the font path of `DAMAGE_TEXT_FONT`
 
+I have plenty of fonts in the `assets/font` folder you can choose from. Or add a new.
+
 ### Do you have a BigWigs or Deadly Boss Mods Skin?
 
-No, not really. But you can use one of the Lyn statusbar textures which are available to get the look of a "small bar below" the text, like my player unit frame.
-
-### How can I add hotkey bindings?
-
-1. Open `rButtonTemplate_Lyn/theme.lua`
-2. Search for `hotkey`
-3. Change the `alpha` value from 0 to the value you like (1 is fully visible)
+No, not really. But my fonts and statusbar textures are all in available per SharedMedia.
 
 ### How can I use your button skin on my WeakAura icons?
 
@@ -49,22 +45,14 @@ Not possible. Best you could do is when you use [CleanIcons](http://www.wowinter
 3. If you are already ingame, reload your UI by typing `/rl` into the chat.
 4. `ESC > Interface Options > Action Bars` activate the remaining action bars.
 
-### How can I move the Info bar?
-
-1. Open `LynInfoBar/modules/bar.lua`
-2. Remove the `--` in line 15
-3. Add `--` in line 16
-4. Remove the `--`on line 29
-5. Add `--` in line 30
-
-That, however, **only** changes the Info bar. 
-
 ### How can I move the tooltip?
 
 1. Open `LynTooltip/modules/tip.lua`
 2. Edit the `TipPosition` values.
 
-### You changed the position of your bottom bar again, my action bars and buffs are not like yours!
+But with this settings you will not be able to add it to your Cursor.
+
+### Positions of action bars and buffs look a bit off 
 
 1. Type in `/rab reset` into the chat.
 2. Type in `/rbf reset` into the chat.
@@ -77,21 +65,16 @@ Type in `/rab reset` into the chat.
 
 Type in `/rbf reset` into the chat.
 
-### Is it possible to show reputation on the experience bar?
-
-No, I removed that. I am planning on adding that as an external bar, so you can show it even if you are not at maximum level. This is, however, at low priority for me.
-
 ### How can I move a specific unit frame?
 
-1. Open `oUF_Lyn/lyn.lua`
-2. Search for `oUF:Factory(function(self)`, after that
-3. Change the `SetPoint()` values of the specific frame you want to move
+1. Navigate to `oUF_Lyn/units/`
+2. Choose which unit frame you want to move. Open the .lua file.
+3. Scroll to the bottom and change the `SetPoint` values.
 
 ### How can I disable raid or party frames?
 
-1. Open `oUF_Lyn/lyn.lua`
-2. Search for `self:SetActiveStyle'Lyn - Party'` or `self:SetActiveStyle'Lyn - Raid'`
-3. Delete or comment out everything from this party till the `party:SetPoint` or `raid:SetPoint` part. Including that line.
+1. Open `oUF_Lyn/oUF_Lyn.toc`
+2. Delete the line with `raid.lua` or `party.lua`
 
 ### How can I change <insert anything here> on the unit frames?
 
