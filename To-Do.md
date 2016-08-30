@@ -6,7 +6,7 @@
 
 ### LynExperience
 
-- Reputation tracker
+- ~~Reputation tracker
 
 ### LynInfoBar
 
@@ -18,6 +18,10 @@
 
 ### oUF_Lyn
 
-- Polish code. It's a friggin' mess
-- Shield display (for tanks)
-- Predicted healing (or so. Maybe)
+- ~~Polish code. It's a friggin' mess~~
+- ~~Shield display (for tanks)~~
+- ~~Predicted healing (or so. Maybe)~~
+
+### rActionBar_Lyn
+
+- Position Bar4 and Bar5
