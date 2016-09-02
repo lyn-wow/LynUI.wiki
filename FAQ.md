@@ -6,6 +6,15 @@ Post it under the [Issues](https://github.com/mtthsw/LynUI/issues) section. Also
 - Steps to reproduce the error
 - If possible, a screenshot
 
+### Everytime I relog/restart/whatever my chat settings are resetted!
+
+Yes. It is intentional. If you don't want my settings follow this steps:
+
+1. Open `LynChat/LynChat.toc`
+2. Remove the line with `settings.lua`
+3. Save
+4. Restart game
+
 ### Do you have or planning a healing layout?
 
 I did, yes. But if you want a serious healing layout use [Grid2](https://mods.curse.com/addons/wow/grid2) or [Vuhdo](https://mods.curse.com/addons/wow/vuhdo). I only impelement a basic Grid-style layout.
