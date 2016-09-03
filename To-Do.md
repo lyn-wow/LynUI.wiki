@@ -25,4 +25,4 @@
 
 ### rActionBar_Lyn
 
-- Position Bar4 and Bar5
+- ~~Position Bar4 and Bar5~~
