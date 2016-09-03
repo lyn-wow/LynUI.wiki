@@ -6,7 +6,7 @@
 
 ### LynExperience
 
-- ~~Reputation tracker
+- ~~Reputation tracker~~
 - Honor bar
 
 ### LynInfoBar
