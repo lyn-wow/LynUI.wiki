@@ -16,6 +16,13 @@
 ### LynQuest
 
 - ~~Rework~~
+- Finally get rid of that damn tainting (damn you, Blizzard!)
+- New textures for these (1), (2) numbers
+
+### LynMinimap
+
+- New textures for difficulty flags
+- New animated texture for the LFG
 
 ### oUF_Lyn
 
