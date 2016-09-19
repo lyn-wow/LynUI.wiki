@@ -29,6 +29,7 @@
 - ~~Polish code. It's a friggin' mess~~
 - ~~Shield display (for tanks)~~
 - ~~Predicted healing (or so. Maybe)~~
+- Party targets
 
 ### rActionBar_Lyn
 
