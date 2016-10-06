@@ -1,6 +1,6 @@
 ### Lyn
 
-- Aurora: plugin for ls: Toasts
+- ~~Aurora: plugin for ls: Toasts~~
 - ~~LiteBag/Aurora: Fix bug (Open Inventory, go to Merchant, Open Merchant window. Bag lose borders)~~
 - ~~Aurora: Adding "Invite" Button back to FriendsFrame~~
 
@@ -16,7 +16,7 @@
 ### LynQuest
 
 - ~~Rework~~
-- Finally get rid of that damn tainting (damn you, Blizzard!)
+- ~~Finally get rid of that damn tainting (damn you, Blizzard!)~~
 - New textures for these (1), (2) numbers
 
 ### LynMinimap
@@ -30,6 +30,8 @@
 - ~~Shield display (for tanks)~~
 - ~~Predicted healing (or so. Maybe)~~
 - Party targets
+- Debuffs on raid frames
+- Predicted Healing plugin for raid frames
 
 ### rActionBar_Lyn
 
