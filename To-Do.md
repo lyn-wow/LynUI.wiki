@@ -1,3 +1,7 @@
+### General
+
+The biggest change will be that I split all my stuff in single addons and release them individually. After that I will not make a whole UI for release, because most people only use my map or quest tracker. You can build your own then. **But** this will need some time, till then, all stays the same.
+
 ### Lyn
 
 - ~~Aurora: plugin for ls: Toasts~~
